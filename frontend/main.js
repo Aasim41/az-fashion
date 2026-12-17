@@ -638,9 +638,15 @@ document.getElementById('filterSearch')?.addEventListener('keypress', (e) => {
       authSubmitText.innerText = 'Create Account & Enter';
       authToggleText.innerText = 'Already have an account?';
       authToggle.innerText = 'Sign in';
-      if (nameGroup) nameGroup.style.display = 'flex';
+      if (nameGroup) {
+        nameGroup.style.display = 'flex';
+        nameGroup.style.flexDirection = 'column';
+      }
       if (nameInput) nameInput.required = true;
-      if (obPhoneGroup) obPhoneGroup.style.display = 'flex';
+      if (obPhoneGroup) {
+        obPhoneGroup.style.display = 'flex';
+        obPhoneGroup.style.flexDirection = 'column';
+      }
       if (obPhoneInput) obPhoneInput.required = true;
       if (obEmailLabel) obEmailLabel.innerText = 'Email Address';
       if (document.getElementById('obEmailInput')) document.getElementById('obEmailInput').placeholder = 'Enter your email';

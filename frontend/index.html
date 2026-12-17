@@ -504,7 +504,7 @@
             <button class="modal-back-btn magnetic" onclick="document.getElementById('productDetailsModal').classList.remove('active')"><i class="fas fa-arrow-left"></i> Back</button>
           </div>
           
-          <div class="product-details-gallery" style="flex: 1; display: flex; flex-direction: column; gap: 12px; width: 100%;">
+          <div class="product-details-gallery" style="display: flex; flex-direction: column; gap: 12px; min-width: 0;">
             <div class="product-main-img-wrap" style="position: relative; border-radius: 12px; overflow: hidden; background: rgba(0,0,0,0.3); aspect-ratio: 3/4; display: flex; align-items: center; justify-content: center;">
               <img id="pdImg" src="" alt="Product Image" style="width: 100%; height: 100%; object-fit: cover; transition: opacity 0.3s ease;">
               <button type="button" id="pdPrevImgBtn" class="gallery-nav-btn prev" style="display: none; position: absolute; left: 10px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.65); color: white; border: 1px solid rgba(255,255,255,0.2); width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 1rem; z-index: 5;"><i class="fas fa-chevron-left"></i></button>
@@ -516,8 +516,8 @@
             </div>
           </div>
           
-          <div class="product-details-info" style="flex: 1; text-align: left; color: white;">
-            <h2 id="pdName" style="font-family: var(--font-serif); font-size: 2rem; color: var(--gold); margin-bottom: 10px;"></h2>
+          <div class="product-details-info" style="flex: 1; min-width: 0; text-align: left; color: white;">
+            <h2 id="pdName" style="font-family: var(--font-serif); font-size: 2rem; line-height: 1.25; color: var(--gold); margin-bottom: 10px; overflow-wrap: break-word;"></h2>
             <div id="pdPrice" style="font-size: 1.5rem; font-weight: 600; margin-bottom: 15px;"></div>
             <p id="pdDesc" style="font-family: var(--font-sans); font-size: 1rem; color: rgba(255,255,255,0.8); margin-bottom: 20px;"></p>
             
